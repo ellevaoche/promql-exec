@@ -1,0 +1,6 @@
+promql-exec
+profiles.yaml
+profiles/*.yaml
+!profiles/*.sample.yaml
+queries/*.yaml
+!queries/*.sample.yaml

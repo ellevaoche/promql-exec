@@ -1,0 +1,8 @@
+profiles:
+  example:
+    serverAddress: "https://prometheus.example.com"
+    user: "your-user"
+    password: "your-password"
+    values:
+      job: "example-job"
+      instance: "example-instance:9090"

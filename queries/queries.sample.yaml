@@ -1,0 +1,8 @@
+queries:
+  http-requests-rate:
+    description: "Rate of HTTP requests per second"
+    query: 'sum(rate(http_requests_total{job="{{ .job }}", instance="{{ .instance }}"}[1m]))'
+
+  list-jobs:
+    description: "List all jobs"
+    query: 'group by (job) (up)'
